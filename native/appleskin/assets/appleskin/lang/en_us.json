@@ -1,0 +1,13 @@
+{
+  "appleskin.setting.enable_mod": "AppleSkin",
+  "appleskin.setting.show_saturation": "Saturation icons",
+  "appleskin.setting.exhaustion": "Exhaustion strip",
+  "appleskin.setting.preview": "Held food preview",
+  "appleskin.setting.show_tooltip": "Food values in tooltips",
+  "appleskin.setting.animation": "Preview animation",
+  "appleskin.setting.fade": "Fade",
+  "appleskin.setting.pulse": "Pulse",
+  "appleskin.setting.both": "Fade + pulse",
+  "appleskin.food": "Hunger +%s",
+  "appleskin.saturation": "Saturation +%s"
+}

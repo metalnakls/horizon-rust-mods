@@ -2,7 +2,7 @@ id = "appleskin_hzn"
 name = "AppleSkin (Horizon)"
 version = "0.2.1"
 description = "Shows the saturation hidden behind your hunger bar, and what a food item will restore."
-authors = ["Jorungandr"]
+authors = ["Jorungandr", "soufied"]
 license = "MIT"
 api = "0.2"
 side = "client"
@@ -10,5 +10,21 @@ capabilities = ["registries"]
 
 [native]
 game = "26.3"
-horizon = "5ef7734fdd854add5efd6817178be3c988d8d050"
+horizon = "334d6d20fe6c1506e7ada5fe46d6fba44fcc915a"
 mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+
+[[native.module]]
+id = "hunger"
+file = "crates/horizon-client/src/game.rs"
+name = "appleskin_hud"
+source = "src/hunger.rs"
+
+[[native.mixin]]
+id = "snapshot"
+target = "horizon_client::game::native_hooks::base::Game<'_>::native_gui_layer_post"
+kind = "HEAD"
+helper = "src/mixins/snapshot.rs"
+bindings = [
+    { name = "game", ty = "&crate::game::Game<'_>", value = "&*self" },
+    { name = "layer", ty = "&str", value = "layer" },
+]

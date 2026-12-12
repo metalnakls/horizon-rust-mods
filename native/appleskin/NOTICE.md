@@ -6,9 +6,8 @@ AppleSkin (Horizon) is an independent native mod for Horizon, written for this p
 - Original mod & artwork: **AppleSkin** by squeek502 and contributors,
   <https://github.com/squeek502/AppleSkin>, released under **The Unlicense** (public domain).
   - The hunger and saturation layout, highlight, and tooltip logic are written in Rust for Horizon's mod API.
-  - The four 9×9 saturation overlay sprites embedded in `src/logic.rs` (`SATURATION`) are transcribed from AppleSkin's HUD sprite artwork (`assets/appleskin/textures/icons.png`) under The Unlicense (full upstream licence text reproduced below).
-- The earlier `.hnmod` Horizon port by soufied (`AppleSkin-Horizon`) was read for hook usage only;
-  no source from it is included, and its own MIT terms are unaffected.
+  - The four 9×9 saturation overlay sprites embedded in `src/icons.rs` (`SATURATION`) are transcribed from AppleSkin's HUD sprite artwork (`assets/appleskin/textures/icons.png`) under The Unlicense (full upstream licence text reproduced below).
+- The earlier `.hnmod` Horizon port by soufied (`AppleSkin-Horizon`) informed the HUD preview in the local Horizon port.
 
 Not affiliated with or endorsed by Mojang, Microsoft, squeek502, or the Horizon team.
 Minecraft assets are not included: players bring their own copy of the game.
